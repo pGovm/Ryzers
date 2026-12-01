@@ -26,5 +26,6 @@ environment_variables:
 # Compiled-kernel cache reused across runs
 volume_mappings:
   - "$PWD/workspace/genesis/cache:/root/.cache"
+  - "$PWD/genesis-ros2-rocm:/root/genesis-ros2-rocm"
 
 # docker_extra_run_flags: "run flags" # Additional flags to pass to the `docker run` command
