@@ -38,8 +38,10 @@ To get started, clone the repository and install the required dependencies:
 
 ```bash
 git clone https://github.com/AMDResearch/Ryzers
-pip install Ryzers/
+uv tool install -e Ryzers/
 ```
+
+Or with pip: `pip install -e Ryzers/`. Install in editable mode (`-e`) so `ryzers` can find the `packages/` directory from any working directory.
 
 For detailed installation instructions and requirements, refer to the [included documentation](https://amdresearch.github.io/Ryzers/installation.html).
 
